@@ -20,6 +20,9 @@ var NE = {
   /* nav and contents */
   'Bheerkot Vision 2084 Sagar Thapa (Dolphin)': 'भीरकोट भिजन २०८४ <span>सागर थापा (डल्फिन)</span>',
   'Candidate': 'उम्मेदवार',
+  'Home': 'घर',
+  'This sector': 'यो क्षेत्र',
+  'All sectors': 'सबै क्षेत्र',
   'Contents': 'विषयसूची',
   'Best features': 'मुख्य कुरा',
   'Sectors': 'क्षेत्रहरू',
@@ -634,10 +637,18 @@ function applyLang(lang, items) {
   var meta = document.querySelector('meta[name="description"]');
   if (meta) {
     if (!meta.dataset.orig) meta.dataset.orig = meta.getAttribute('content');
-    meta.setAttribute('content', lang === 'ne' ? NE_META : meta.dataset.orig);
+    var neDesc = document.querySelector('meta[name="page-desc-ne"]');
+    var enDesc = document.querySelector('meta[name="page-desc-en"]');
+    meta.setAttribute('content', lang === 'ne'
+      ? (neDesc ? neDesc.getAttribute('content') : NE_META)
+      : (enDesc ? enDesc.getAttribute('content') : meta.dataset.orig));
   }
   if (!window.__enTitle) window.__enTitle = document.title;
-  document.title = lang === 'ne' ? NE_TITLE : window.__enTitle;
+  var enTitleMeta = document.querySelector('meta[name="page-title-en"]');
+  var neTitleMeta = document.querySelector('meta[name="page-title-ne"]');
+  document.title = lang === 'ne'
+    ? (neTitleMeta ? neTitleMeta.getAttribute('content') : NE_TITLE)
+    : (enTitleMeta ? enTitleMeta.getAttribute('content') : window.__enTitle);
   ['en', 'ne'].forEach(function (l) {
     var b = document.getElementById('lang-' + l);
     if (b) b.classList.toggle('active', l === lang);

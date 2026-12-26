@@ -9,7 +9,10 @@ Swarek paragliding tourism ("Sky Bheerkot"), digital services, inclusion, enviro
 ## Project layout
 
 ```
-index.html                  Public single-page site
+index.html                  Public overview with the nine sector cards
+education.html, jobs.html, agriculture.html, roads.html, health.html,
+tourism.html, digital.html, women-youth.html, environment.html
+                             One section per page, same header/footer/nav shell
 dashboard/                  Separate local candidate dashboard (own area at /dashboard/, browser only)
 src/styles/main.css         Clean document-style CSS (no frameworks)
 src/scripts/main.js         Mobile nav + active section + form note only
