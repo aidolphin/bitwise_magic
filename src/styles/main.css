@@ -156,6 +156,7 @@ section:first-of-type { border-top: none; }
 .hl-green { background: var(--green-tint); border-color: #bfe3cd; } .hl-green .no { background: var(--green); } .hl-green .go { color: var(--green); }
 .hl-amber { background: var(--amber-tint); border-color: #f0dcb4; } .hl-amber .no { background: var(--amber); } .hl-amber .go { color: var(--amber); }
 .hl-rose  { background: var(--rose-tint);  border-color: #f0c9c9; } .hl-rose .no { background: var(--rose); }  .hl-rose .go { color: var(--rose); }
+.hl-olive { background: #f4f6ee; border-color: #d7e0a4; } .hl-olive .no { background: #7a9a2f; } .hl-olive .go { color: #6a8227; }
 .hl-card:active { transform: scale(0.99); }
 
 /* ---------- section headings ---------- */
@@ -298,7 +299,7 @@ footer strong { color: #fff; }
   .toc h2 { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--muted); margin-bottom: 0.7rem; }
   .toc a { display: flex; align-items: center; min-height: 44px; color: var(--ink-2); text-decoration: none; font-size: 0.92rem; }
   .toc a:hover { color: var(--blue); }
-  .hl-grid { grid-template-columns: repeat(4, 1fr); }
+  .hl-grid { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
   .fact-row { grid-template-columns: repeat(5, 1fr); }
   .bottom-bar { display: none; }
   body { padding-bottom: 0; }

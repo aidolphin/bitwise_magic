@@ -69,6 +69,7 @@ var NE = {
   /* highlight cards */
   'Start here': 'यहाँबाट सुरु गर्नुहोस्',
   'Four first promises': 'पहिलो चार प्रतिबद्धता',
+  'Five first promises': 'पहिले गरिने पाँच काम',
   'Sky Bheerkot paragliding': 'स्काई भीरकोट प्याराग्लाइडिङ',
   'Swarek Maidan (Ward 5) already hosts a paragliding school and foreign trainees. This plan adds safety, local sky jobs, and homestays around it.':
     'स्वरेक मैदान (वडा नं. ५) मा पहिले नै प्याराग्लाइडिङ विद्यालय छ र विदेशी प्रशिक्षार्थीहरू आउँछन्। यो योजनाले त्यहाँ सुरक्षा, आकाशसँग सम्बन्धित स्थानीय रोजगारी र आसपास होमस्टे थप गर्नेछ।',
@@ -209,6 +210,9 @@ var NE = {
     '<strong>कम्पोस्ट खाद्य पहिले, रासायनिक खाद्य कम:</strong> कृषि विज्ञ र किसानले भारी खेती गर्न भन्छन्, तर दीर्घकालसम्म रासायनिक खाद्य प्रयोग गर्दा माटो कमजोर हुन्छ। पहिलो वर्षमा नगरपालिकाले स्थानीय खेती र घरको जैविक फोहोरबाट कम्पोस्ट खाद्य उत्पादन एकाइ स्थापना गर्नेछ, कृषि विस्तारकर्मीसँग परीक्षण गर्नेछ र किसानहरूलाई प्रकाशित मूल्यमा राम्रो कम्पोस्ट खाद्य उपलब्ध गराउनेछ ताकि माटो बिग्रनुको सट्टा पुनर्प्राप्त होस्। पहिलो वर्षमा माटो परीक्षण परिणाम प्रकाशित भएसम्म रासायनिक खाद्यको कुनै मात्राको वाचा गरिएको छैन।',
   'International market access for higher prices: where volume and quality are proven (spices, honey, cardamom, ginger), the municipality will help farmer groups meet export-quality checks and link with recognised buyers so produce can be sold at international prices rather than only local market rates. This is a facilitation role; no export licence or foreign buyer is promised here.':
     '<strong>अन्तर्राष्ट्रिय बजारमा बढी मूल्यको पहुँच:</strong> जहाँ मात्रा र गुणस्तर प्रमाणित छ (मसला, मह, अलैँची, अदुवा), नगरपालिकाले किसान समूहलाई निर्यात-गुणस्तर जाँच पुर्याउन र मान्यता प्राप्त क्रेतासँग जोड्न सहयोग गर्नेछ ताकि उत्पादन स्थानीय बजारको सट्टा अन्तर्राष्ट्रिय मूल्यमा बिक्री गर्न सकियोस्। यो सहजिकरणको भूमिका मात्र हो; कुनै निर्यात लाइसेन्स वा विदेशी क्रेताको वाचा गरिएको छैन।',
+  'Collection points with digital weighing and printed receipts, community compost support, and veterinary care so farm income rises through better markets and animal health.':
+    'सङ्कलन केन्द्रहरू, डिजिटल तौल र रसीद, कम्पोस्ट खाद्य सहयोग र पशु चिकित्सा सेवा, ताकि किसानको आम्दानी राम्रो बजार र जनावरको स्वास्थ्यबाट बढोस्।',
+  'Agriculture plan': 'कृषि योजना',
   'Technology as a pilot: drone or AI crop advice only as a small trial alongside human extension workers, and learning from the terrace-irrigation “Smart Sprayer” field project already tested with farmers in Bheerkot and Putalibazar in 2025, which the municipality can partner with rather than duplicate.':
     '<strong>प्रविधि परीक्षणका रूपमा:</strong> ड्रोन वा कृत्रिम बुद्धिमत्ता बाली सल्लाह मानवीय कृषि विस्तारकर्मीसँगै सानो परीक्षणका रूपमा मात्र, र सन् २०२५ मा भीरकोट र पुत्तलीबजारमा किसानहरूसँग पहिले नै परीक्षण गरिएको टेरेस सिँचाइ “स्मार्ट स्प्रेयर” क्षेत्र परियोजनाबाट सिक्दै जाने छ, नगरपालिकाले त्यसलाई नक्कल होइन, साझेदारी गर्नेछ।',
   'Measure: produce sold through collection points, prices received vs. mandi average, vaccination coverage. Lead & funding: municipality with the Agriculture Knowledge Centre; cooperatives for processing; province/federal subsidy schemes where available.':
