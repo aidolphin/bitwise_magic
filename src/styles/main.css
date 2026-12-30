@@ -477,3 +477,18 @@ a, button, input, select, textarea { touch-action: manipulation; }
 .multi-select label:has(input:checked) { border-color: var(--primary); background: var(--primary-tint); font-weight: 700; }
 @media (max-width: 639px) { .kv { grid-template-columns: 1fr 1fr; } }
 td a { display: inline-block; padding: 0.45rem 0.25rem; }
+
+/* New data tables */
+#ward-population table th:nth-child(1), #ward-population table td:nth-child(1) { width: 12%; }
+#ward-population table th:nth-child(2), #ward-population table td:nth-child(2) { width: 28%; }
+#ward-population table th:nth-child(3), #ward-population table td:nth-child(3) { width: 18%; }
+#ward-population table th:nth-child(4), #ward-population table td:nth-child(4) { width: 20%; }
+#ward-population table th:nth-child(5), #ward-population table td:nth-child(5) { width: 22%; }
+#caste table th:nth-child(1), #caste table td:nth-child(1) { width: 50%; }
+#caste table th:nth-child(2), #caste table td:nth-child(2) { width: 25%; }
+#caste table th:nth-child(3), #caste table td:nth-child(3) { width: 25%; }
+#abroad table th:nth-child(1), #abroad table td:nth-child(1) { width: 60%; }
+#abroad table th:nth-child(2), #abroad table td:nth-child(2) { width: 40%; }
+#employment table th:nth-child(1), #employment table td:nth-child(1) { width: 30%; }
+#employment table th:nth-child(2), #employment table td:nth-child(2) { width: 35%; }
+#employment table th:nth-child(3), #employment table td:nth-child(3) { width: 35%; }
