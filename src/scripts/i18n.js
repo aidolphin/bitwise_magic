@@ -484,7 +484,7 @@ var NE = {
   'CEHRD IEMIS 2081, as reported by EduSanjal local-level profile': 'CEHRD IEMIS २०८१, एडुसञ्जाल स्थानीय तह प्रोफाइलमा रिपोर्ट भएअनुसार',
   'Altitude range': 'उचाइ दायरा',
   'About 713 m (Changchangadi) to 1,735 m (Narayangiri, Ward 9; Tamuko Lake, Ward 8)':
-    'करिब <strong>७१३ मिटर</strong> (चाङचाङ्गाडी) देखि <strong>१,७३५ मिटर</strong> (नारायणगिरी, वडा नं. ९, तामुको ताल, वडा नं. ८)',
+    'करिब <strong>७१३ मिटर</strong> (छाङछाङ्दी (छायाँक्षेत्र) देखि <strong>१,७३५ मिटर</strong> (नारायणगिरी, वडा नं. ९, तामुको ताल, वडा नं. ८)',
   'Borders': 'सिमाना',
   'Biruwa RM & Putalibazar (east), Parbat district (west), Arjunchaupari RM & Putalibazar (north), Waling (south)':
     'बिरुवा गाउँपालिका र पुत्तलीबजार (पूर्व), पर्वत जिल्ला (पश्चिम), अर्जुनचौपारी गाउँपालिका र पुत्तलीबजार (उत्तर), वालिङ (दक्षिण)',
@@ -572,7 +572,40 @@ var NE = {
   'Sky Bheerkot, Swarek': 'स्काई भीरकोट, स्वरेक',
   'bheerkotmun.gov.np': 'bheerkotmun.gov.np',
   'info@bheerkotmun.gov.np': 'info@bheerkotmun.gov.np',
-  '063-400106': '063-400106'
+  'Five priorities for Bheerkot': 'भीरकोटका पाँच प्राथमिकता',
+  'Tourism and local economy': 'पर्यटन र स्थानीय अर्थतन्त्र',
+  'Demographics': 'जनसाङ्ख्यिकी',
+  'Bheerkot in numbers': 'सङ्ख्यामा भीरकोट',
+  'Ward population': 'वडागत जनसङ्ख्या',
+  'Abroad population': 'विदेशमा रहेका बासिन्दा',
+  'Education data': 'शिक्षा तथ्याङ्क',
+  'Caste breakdown': 'जातजाति विवरण',
+  'Facebook': 'फेसबुक',
+  'Instagram': 'इन्स्टाग्राम',
+  'LinkedIn': 'लिंक्डइन',
+  'GitHub': 'गिटहब',
+  '22% of the budget. A published road master plan ranks every road by people served and farm access, posted at every ward office.':
+    'बजेटको २२%। सार्वजनिक सडक गुरुयोजनाले सेवाग्राही सङ्ख्या र खेती पहुँचअनुसार हरेक सडक क्रमबद्ध गर्छ, हरेक वडा कार्यालयमा टाँसिनेछ।',
+  '15% of the budget. 44 schools, 5 with +2 programmes. Digital classrooms, one skills hub per ward, evening adult literacy for 3,900 non-literate residents.':
+    'बजेटको १५%। ४४ विद्यालय, ५ वटामा +2 कार्यक्रम। डिजिटल कक्षा, हरेक वडामा एउटा सीप केन्द्र, ३,९०० निरक्षर बासिन्दाका लागि साँझको साक्षरता कक्षा।',
+  '13% of the budget. Collection points with digital weighing, price boards, veterinary service, compost fertilizer for soil recovery.':
+    'बजेटको १३%। डिजिटल तराजुसहित सङ्कलन केन्द्र, मूल्य बोर्ड, पशु चिकित्सा सेवा, माटो पुनर्प्राप्तिका लागि कम्पोस्ट खाद्य।',
+  '12% of the budget. Ward assistants help every household join and renew national health insurance. Published baseline in Year 1.':
+    'बजेटको १२%। वडा सहयोगीहरूले हरेक परिवारलाई राष्ट्रिय स्वास्थ्य बीमामा जोडिन र नवीकरण गर्न मद्दत गर्छन्। पहिलो वर्षमा आधार तथ्याङ्क प्रकाशित हुनेछ।',
+  '8-10% of the budget. Swarek paragliding (Ward 5) already hosts foreign trainees. Homestays, safety, and local sky jobs.':
+    'बजेटको ८-१०%। स्वरेक प्याराग्लाइडिङ (वडा नं. ५) मा पहिले नै विदेशी प्रशिक्षार्थी आउँछन्। होमस्टे, सुरक्षा र आकाशसँग सम्बन्धित स्थानीय रोजगारी।',
+  'Heritage villages and homestay circuit':
+    'सम्पदा गाउँ र होमस्टे बाटो',
+  'Bheerkot\'s tourism potential extends beyond Swarek. A homestay and heritage trail can link Khilung, Dhapuk, Pakhare, Thulibhanjyang, Okadi and Chyauri Kharka, each with Gurung community homestays, traditional Rodighar, Ghatu and Sorathi dances, and organic hill hospitality. Kshetri villages (Darsing Dahathum, Banethok Deurali, Tilahar, Kalikakot) add Panache Baja, Bhajan and Balun traditions, Kul Puja and stone water spouts. Bheerkot Durbar is a cradle of the Shah dynasty: Bhupal settled here, and his sons ruled hill principalities before Kulmandan received the Shah title and Drabya Shah founded Gorkha. Chhangchhangdi (Chhaya Kshetra), a Shiva shrine beside the highway, draws crowds at Maha Shivaratri. Each stop can carry a Google Maps listing, QR boards and a shared booking contact list.':
+    'भीरकोटको पर्यटन सम्भावना स्वरेकभन्दा टाढा पुग्छ। खिलुङ, ढापुक, पाखरे, थुलीभाञ्ज्याङ, ओकाडी र च्याउरी खर्क जोड्ने होमस्टे र सम्पदा बाटो, गुरुङ समुदायको होमस्टे, रोधीघर, घाटु र सोरठी नृत्य, र जैविक पहाडी आतिथ्यसहित। दार्सिङ दहथुम, बानेथोक देउराली, तिलाहार, कालिकाकोटका खस क्षेत्री गाउँहरूमा पञ्चे बाजा, भजन र बालुन परम्परा, कुल पूजा र ढुङ्गे धारा। भीरकोट दरबार शाह वंशको जन्मस्थल हो: भूपाल यहाँ बसेका थिए, उनका छोराहरूले पहाडी राज्य चलाए, त्यसपछि कुलमण्डनले शाह उपाधि पाए र द्रव्य शाहले गोरखा स्थापना गरे। राजमार्ग छेउको छाङ्छाङ्दी (छायाँक्षेत्र), शिव मन्दिर, महाशिवरात्रीमा भीड लाग्छ। हरेक ठाउँमा गुगल म्याप सूची, QR बोर्ड र साझा बुकिङ सम्पर्क सूची राख्न सकिन्छ।',
+  'Age structure (2021)': 'उमेर संरचना (सन् २०२१)',
+  'Mother tongues (2021)': 'मातृ भाषा (सन् २०२१)',
+  'Religions (2021)': 'धर्म (सन् २०२१)',
+  'Designated homestay hubs': 'तोकिएका होमस्टे केन्द्रहरू',
+  'Akabare chili (2026)': 'अकबरे खुर्सानी (सन् २०२६)',
+  'Key heritage sites': 'मुख्य सम्पदा स्थलहरू',
+  'bheerkotmun.gov.np': 'bheerkotmun.gov.np',
+  'info@bheerkotmun.gov.np': 'info@bheerkotmun.gov.np',
 };
 
 var NE_LABELS = {
@@ -669,16 +702,24 @@ function applyLang(lang, items) {
   if (toc) toc.setAttribute('aria-label', lang === 'ne' ? 'विषयसूची' : 'Contents');
   var bar = document.querySelector('.bottom-bar');
   if (bar) bar.setAttribute('aria-label', lang === 'ne' ? 'छिटो कामहरू' : 'Quick actions');
+  document.querySelectorAll('.np').forEach(function (el) {
+    el.style.display = (lang === 'ne') ? '' : 'none';
+  });
   try { localStorage.setItem('bheerkot-lang', lang); } catch (e) { /* private mode */ }
+  // Preserve language across page navigation
+  document.querySelectorAll('a[href]').forEach(function (a) {
+    var href = a.getAttribute('href');
+    if (!href || href.startsWith('http') || href.startsWith('#') || href.startsWith('mailto') || href.startsWith('tel')) return;
+    if (href.indexOf('lang=') !== -1) return;
+    var sep = href.indexOf('?') !== -1 ? '&' : '?';
+    a.setAttribute('href', href + sep + 'lang=' + lang);
+  });
 }
 
 function init() {
   var items = collect();
   var params = new URLSearchParams(location.search);
   var lang = params.get('lang');
-  if (lang !== 'en' && lang !== 'ne') {
-    try { lang = localStorage.getItem('bheerkot-lang'); } catch (e) { lang = null; }
-  }
   if (lang !== 'en' && lang !== 'ne') lang = 'ne';
   applyLang(lang, items);
   document.querySelectorAll('[data-setlang]').forEach(function (b) {
